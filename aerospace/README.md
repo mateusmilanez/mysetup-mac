@@ -25,15 +25,17 @@ chmod +x ~/.aerospace/move.sh ~/.aerospace/switch.sh
 | `.aerospace.toml` | Main AeroSpace configuration |
 | `move.sh` | Script to move the focused window to a chosen workspace |
 | `switch.sh` | Script to switch to a chosen workspace |
+| `rename.sh` | Script to rename the current workspace |
 
 ## Interactive Workspace Picker
 
-Two keybindings use `choose` to open a fuzzy-search popup listing all open workspaces. You can either select an existing workspace or type a new name — AeroSpace creates it automatically.
+Three keybindings use `choose` to open a fuzzy-search popup listing all open workspaces. You can either select an existing workspace or type a new name — AeroSpace creates it automatically.
 
 | Keybinding | Action |
 |------------|--------|
-| `alt-m` | Switch to a workspace |
-| `alt-shift-m` | Move the focused window to a workspace |
+| `alt-p` | Switch to a workspace |
+| `alt-shift-p` | Move the focused window to a workspace |
+| `alt-shift-r` | Rename the current workspace |
 
 ## Key Bindings Reference
 
@@ -62,8 +64,9 @@ Two keybindings use `choose` to open a fuzzy-search popup listing all open works
 |------------|--------|
 | `alt-1` to `alt-0` | Switch to workspace 1–10 |
 | `alt-shift-1` to `alt-shift-0` | Move window to workspace 1–10 |
-| `alt-m` | Switch to workspace (interactive picker) |
-| `alt-shift-m` | Move window to workspace (interactive picker) |
+| `alt-p` | Switch to workspace (interactive picker) |
+| `alt-shift-p` | Move window to workspace (interactive picker) |
+| `alt-shift-r` | Rename current workspace (interactive picker) |
 | `alt-tab` | Toggle last workspace |
 | `alt-shift-tab` | Move workspace to next monitor |
 
